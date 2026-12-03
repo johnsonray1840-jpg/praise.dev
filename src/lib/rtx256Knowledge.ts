@@ -226,6 +226,32 @@ export const RTX256_KNOWLEDGE_BASE = {
       verifiedAccomplishments:
         'End-to-end relational PostgreSQL and serverless cron architecture with full administrative CRUD governance.',
     },
+    {
+      id: 'silverhawk-bank',
+      name: 'Silverhawk Digital Banking Platform',
+      shortName: 'Silverhawk Bank',
+      deployedDate: 'August 2026',
+      description:
+        'Institutional-grade retail & corporate digital banking core engineered around an atomic double-entry general ledger, idempotent transaction processing, RBAC/permission guards, and OWASP-aligned security controls.',
+      purpose:
+        'Models real-world financial infrastructure where every monetary movement—internal transfers, international wires, FX, cards, loans, savings, escrow, and payroll—flows through an atomic double-entry ledger with Decimal.js precision.',
+      technologies: ['NestJS', 'TypeScript', 'Prisma ORM', 'MySQL 8', 'Socket.IO', 'Docker'],
+      features: [
+        'Atomic double-entry general ledger with Decimal.js arbitrary-precision arithmetic',
+        'Idempotency key interceptor & rate limiting (NestJS Throttler)',
+        'Customer Banking Portal (/dashboard) with multi-currency accounts, FX, cards, loans, and escrow',
+        'Executive Admin & Compliance Console (/admin) with multi-role RBAC guards',
+        'Real-time Socket.IO notifications and Docker Compose deployment',
+      ],
+      architecture:
+        'Modular NestJS backend (35+ domain modules) with Prisma ORM and MySQL 8, OWASP security headers, JWT + RBAC permission guards, and a unified Customer/Admin web portal.',
+      challengesSolved:
+        'Replaced naive balance mutations with an auditable, idempotent double-entry ledger to guarantee financial consistency under concurrent transactions.',
+      liveUrl: 'https://github.com/johnsonray1840-jpg/silverhawkbank',
+      repoUrl: 'https://github.com/johnsonray1840-jpg/silverhawkbank',
+      verifiedAccomplishments:
+        'Containerized full-stack core banking platform with double-entry accounting, idempotency protection, and RBAC.',
+    },
   ] as ProjectRecord[],
 
   // ============================================================================
@@ -632,6 +658,13 @@ Praise engineered dedicated **User and Admin CRUD dashboards**, an automated **c
 It combines vehicle inventory management, JWT-protected RBAC admin dashboards, and dealership analytics with **Socket.IO** for real-time inventory updates and **Cloudinary** pipelines for automated multi-image optimization.`;
   }
 
+  if (lower.includes('silverhawk') || lower.includes('banking') || lower.includes('bank') || lower.includes('ledger') || lower.includes('nestjs')) {
+    const p = kb.projects[4];
+    return `**${p.name}** (${p.repoUrl}) is built with **${p.technologies.join(', ')}**.
+
+${p.purpose} It includes a **Customer Banking Portal** (multi-currency accounts, FX, transfers, cards, loans, escrow) and an **Executive Admin & Compliance Console** backed by a modular NestJS + Prisma + MySQL 8 architecture with **idempotency keys, RBAC guards, Socket.IO notifications, and Docker Compose**.`;
+  }
+
   if (lower.includes('orc') || lower.includes('investment') || lower.includes('neon') || lower.includes('cron')) {
     const p = kb.projects[3];
     return `The **${p.name}** is built with **${p.technologies.join(', ')}**.
@@ -851,12 +884,13 @@ You can also check his GitHub (https://github.com/johnsonray1840-jpg) or ask me 
 
   // 10. Category C — All Projects Overview
   if (lower.includes('project') || lower.includes('built') || lower.includes('portfolio') || lower.includes('systems') || lower.includes('work')) {
-    return `Here are four key production systems Praise has architected:
+    return `Here are five key production systems Praise has architected:
 
-1. **Jay's Food Court** (https://jays-food-court.vercel.app) — 4-sided food delivery & logistics marketplace with Customer, Kitchen, Rider, and Super Admin dashboards (*Next.js, TypeScript, Supabase, PostgreSQL*).
-2. **Global Citizen Immigration Platform** (https://global-immigration-platform.vercel.app/) — Immigration, travel eligibility checker, crypto deposit wallet & 3D WebGL AI guidance platform (*Next.js, TypeScript, Three.js*).
-3. **Lone Star Autos** — Full-stack automotive dealership platform with RBAC admin analytics, Cloudinary media optimization, and live Socket.IO inventory updates (*Node.js, Express, MongoDB, Socket.IO*).
-4. **ORC Investment Platform** — Timed investment programme & admin CRUD system with automated serverless cron ROI tracking (*Node.js, Neon PostgreSQL, Vercel Cron, Resend*).
+1. **Silverhawk Digital Banking Platform** (https://github.com/johnsonray1840-jpg/silverhawkbank) — Retail & corporate digital banking core with an atomic double-entry general ledger, idempotent transactions, and RBAC (*NestJS, TypeScript, Prisma, MySQL 8, Socket.IO, Docker*).
+2. **Jay's Food Court** (https://jays-food-court.vercel.app) — 4-sided food delivery & logistics marketplace with Customer, Kitchen, Rider, and Super Admin dashboards (*Next.js, TypeScript, Supabase, PostgreSQL*).
+3. **Global Citizen Immigration Platform** (https://global-immigration-platform.vercel.app/) — Immigration, travel eligibility checker, crypto deposit wallet & 3D WebGL AI guidance platform (*Next.js, TypeScript, Three.js*).
+4. **Lone Star Autos** — Full-stack automotive dealership platform with RBAC admin analytics, Cloudinary media optimization, and live Socket.IO inventory updates (*Node.js, Express, MongoDB, Socket.IO*).
+5. **ORC Investment Platform** — Timed investment programme & admin CRUD system with automated serverless cron ROI tracking (*Node.js, Neon PostgreSQL, Vercel Cron, Resend*).
 
 Which one would you like to explore in detail?`;
   }

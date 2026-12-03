@@ -1,6 +1,16 @@
 export const DEFAULT_PROJECTS = [
   {
     _id: 'default-0',
+    title: 'Silverhawk Digital Banking Platform',
+    description:
+      'Full-stack retail & corporate digital banking core engineered around an atomic double-entry general ledger (Decimal.js), idempotent transaction processing, RBAC/permission guards, Socket.IO notifications, Customer Banking Portal, and Executive Admin & Compliance Console.',
+    techStack: ['NestJS', 'TypeScript', 'Prisma', 'MySQL 8', 'Socket.IO', 'Docker'],
+    liveUrl: 'https://github.com/johnsonray1840-jpg/silverhawkbank',
+    repoUrl: 'https://github.com/johnsonray1840-jpg/silverhawkbank',
+    deployedAt: '2026-08-24T12:00:00.000Z',
+  },
+  {
+    _id: 'default-1',
     title: "Jay's Food Court",
     description:
       '4-sided online food ordering and delivery marketplace featuring role-based dashboards for Customers, Kitchen Staff, Delivery Riders, and Super Admins, online payment checkout, and real-time order lifecycle tracking.',
