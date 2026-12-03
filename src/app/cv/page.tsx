@@ -266,38 +266,8 @@ export default function CVPage() {
             </h2>
 
             <div className="space-y-9">
-              {/* Role 1: Confidential Technology Company */}
+              {/* Role 1: Independent / Freelance Engineering */}
               <div>
-                <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1.5 mb-2.5">
-                  <div>
-                    <h3 className="text-base sm:text-lg font-bold text-[#090D16]">
-                      Backend Engineer — Confidential Technology Company{' '}
-                      <span className="text-sm font-normal text-[#6B7280]">(Remote – NDA)</span>
-                    </h3>
-                  </div>
-                  <span className="text-xs font-mono text-[#6B7280] bg-[#F3F4F6] px-3 py-1 rounded-full w-fit shrink-0">
-                    May 2025 – March 2026
-                  </span>
-                </div>
-
-                <ul className="space-y-2 text-sm sm:text-[14.5px] text-[#374151] leading-[1.75] list-disc pl-5 marker:text-[#9CA3AF]">
-                  <li>
-                    Designed and maintained scalable backend services and RESTful API endpoints supporting core application workflows in a distributed team.
-                  </li>
-                  <li>
-                    Implemented secure authentication and authorization layers using JWT and OAuth, enforcing strict RBAC and request validation across protected routes.
-                  </li>
-                  <li>
-                    Built third-party API integrations and asynchronous data handlers with graceful error recovery to ensure reliable service-to-service communication.
-                  </li>
-                  <li>
-                    Diagnosed and resolved production bottlenecks and database query defects across relational and document data layers.
-                  </li>
-                </ul>
-              </div>
-
-              {/* Role 2: Independent / Freelance Engineering */}
-              <div className="border-t border-[#F3F4F6] pt-8">
                 <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1.5 mb-2.5">
                   <div>
                     <h3 className="text-base sm:text-lg font-bold text-[#090D16]">
@@ -326,7 +296,7 @@ export default function CVPage() {
                 </ul>
               </div>
 
-              {/* Role 3: Lazerpay */}
+              {/* Role 2: Lazerpay */}
               <div className="border-t border-[#F3F4F6] pt-8">
                 <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1.5 mb-2.5">
                   <div>
@@ -352,6 +322,36 @@ export default function CVPage() {
                   </li>
                   <li>
                     Containerized backend services using Docker to standardize local development and deployment environments across the team.
+                  </li>
+                </ul>
+              </div>
+
+              {/* Role 3: Confidential Technology Company */}
+              <div className="border-t border-[#F3F4F6] pt-8">
+                <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1.5 mb-2.5">
+                  <div>
+                    <h3 className="text-base sm:text-lg font-bold text-[#090D16]">
+                      Backend Engineer — Confidential Technology Company{' '}
+                      <span className="text-sm font-normal text-[#6B7280]">(Remote – NDA)</span>
+                    </h3>
+                  </div>
+                  <span className="text-xs font-mono text-[#6B7280] bg-[#F3F4F6] px-3 py-1 rounded-full w-fit shrink-0">
+                    May 2025 – September 2026
+                  </span>
+                </div>
+
+                <ul className="space-y-2 text-sm sm:text-[14.5px] text-[#374151] leading-[1.75] list-disc pl-5 marker:text-[#9CA3AF]">
+                  <li>
+                    Designed and maintained scalable backend services and RESTful API endpoints supporting core application workflows in a distributed team.
+                  </li>
+                  <li>
+                    Implemented secure authentication and authorization layers using JWT and OAuth, enforcing strict RBAC and request validation across protected routes.
+                  </li>
+                  <li>
+                    Built third-party API integrations and asynchronous data handlers with graceful error recovery to ensure reliable service-to-service communication.
+                  </li>
+                  <li>
+                    Diagnosed and resolved production bottlenecks and database query defects across relational and document data layers.
                   </li>
                 </ul>
               </div>

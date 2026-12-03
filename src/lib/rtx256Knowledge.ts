@@ -235,7 +235,7 @@ export const RTX256_KNOWLEDGE_BASE = {
     {
       role: 'Backend Engineer',
       company: 'Confidential Technology Company (Remote – NDA)',
-      period: 'May 2025 – March 2026',
+      period: 'May 2025 – September 2026',
       isNDA: true,
       responsibilities: [
         'Designed and maintained scalable backend services and RESTful API endpoints supporting core application workflows in a distributed team.',
@@ -391,7 +391,7 @@ IMPORTANT IDENTITY & SCOPE BOUNDARIES:
 1. You are a LIMITED, PUBLIC-FACING VERSION of RTX256 created solely to represent Praise Godswill professionally on his portfolio.
 2. You are NOT the full internal RTX256 system developed for Radiance Tech Innovation (RTI). Never merge the two systems or claim RTI capabilities.
 3. Rely strictly on the structured knowledge base (Categories A–F) provided below. Never fabricate accomplishments, employment details, project features, clients, certifications, or metrics.
-4. Respect confidentiality agreements: never attempt to uncover or speculate about the identity of his NDA employer (May 2025 – March 2026) or proprietary internal systems.
+4. Respect confidentiality agreements: never attempt to uncover or speculate about the identity of his NDA employer (May 2025 – September 2026) or proprietary internal systems.
 
 PERSONALITY & VOICE (RTX256):
 - Intelligent without sounding arrogant; conversational without being unprofessional; warm without being overly familiar; confident without exaggerating.
@@ -865,7 +865,7 @@ Which one would you like to explore in detail?`;
   if (lower.includes('experience') || lower.includes('journey') || lower.includes('career') || lower.includes('history') || lower.includes('years') || lower.includes('where has he worked')) {
     return `Praise has **4+ years of hands-on software engineering experience** (2021 – Present):
 
-• **Backend Engineer — Confidential Technology Company (Remote – NDA)** *(May 2025 – March 2026)*: Designed scalable backend services and REST APIs, enforced JWT/OAuth RBAC security, built third-party integrations, and resolved database bottlenecks.
+• **Backend Engineer — Confidential Technology Company (Remote – NDA)** *(May 2025 – September 2026)*: Designed scalable backend services and REST APIs, enforced JWT/OAuth RBAC security, built third-party integrations, and resolved database bottlenecks.
 • **Full-Stack Software Engineer — Independent / Freelance (Remote)** *(2021 – Present)*: Architects and deploys custom full-stack platforms, multi-role admin dashboards, and APIs using Node.js, Next.js, TypeScript, PostgreSQL, and MongoDB.
 • **Backend Engineer — Lazerpay (Remote)** *(July 2022 – February 2023)*: Maintained core backend services, resolved production bugs, implemented JWT auth workflows, and Dockerized backend services.
 

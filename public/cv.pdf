@@ -15,7 +15,7 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<< /Length 7756 >>
+<< /Length 7741 >>
 stream
 BT /F2 21 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 788.00 Tm (PRAISE GODSWILL) Tj ET
 BT /F3 9 Tf 0.42 0.45 0.5 rg 1 0 0 1 338.00 791.00 Tm ("Thoughtfully engineered. Intentionally built.") Tj ET
@@ -69,25 +69,25 @@ BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 56.00 299.60 Tm (Documents APIs and logi
 BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 312.00 299.60 Tm (Receptive to code reviews and architectural feedback.) Tj ET
 0.75 w 0.88 0.9 0.92 RG 48 284.60 m 547 284.60 l S
 BT /F2 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 48.00 268.60 Tm (PROFESSIONAL EXPERIENCE) Tj ET
-BT /F2 10.2 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 252.60 Tm (Backend Engineer - Confidential Technology Company \(Remote - NDA\)) Tj ET
-BT /F1 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 450.40 252.60 Tm (May 2025 - March 2026) Tj ET
+BT /F2 10.2 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 252.60 Tm (Full-Stack Software Engineer - Independent / Freelance Engineering \(Remote\)) Tj ET
+BT /F1 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 482.60 252.60 Tm (2021 - Present) Tj ET
 BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 237.60 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 237.60 Tm (Designed and maintained scalable backend services and RESTful API endpoints supporting core) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 224.10 Tm (application workflows in a distributed team.) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 237.60 Tm (Partner with businesses and founders to architect, build, and deploy custom full-stack web) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 224.10 Tm (platforms from initial concept to production.) Tj ET
 BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 207.10 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 207.10 Tm (Implemented secure authentication and authorization layers using JWT and OAuth, enforcing) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 193.60 Tm (strict RBAC and request validation across protected routes.) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 207.10 Tm (Engineer backend APIs with Node.js, Express, Next.js Route Handlers, PostgreSQL, and MongoDB) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 193.60 Tm (to power complex CRUD and operational workflows.) Tj ET
 BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 176.60 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 176.60 Tm (Built third-party API integrations and asynchronous data handlers with graceful error) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 163.10 Tm (recovery to ensure reliable service-to-service communication.) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 176.60 Tm (Build secure multi-role admin dashboards, customer session management, and automated) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 163.10 Tm (transactional email pipelines \(Resend, Nodemailer\).) Tj ET
 BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 146.10 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 146.10 Tm (Diagnosed and resolved production bottlenecks and database query defects across relational) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 132.60 Tm (and document data layers.) Tj ET
-BT /F2 10.2 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 107.60 Tm (Full-Stack Software Engineer - Independent / Freelance Engineering \(Remote\)) Tj ET
-BT /F1 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 482.60 107.60 Tm (2021 - Present) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 146.10 Tm (Develop responsive, accessible user interfaces in React, Next.js, TypeScript, and Tailwind) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 132.60 Tm (CSS while managing cloud CI/CD deployments on Vercel and Render.) Tj ET
+BT /F2 10.2 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 107.60 Tm (Backend Engineer - Lazerpay \(Remote\)) Tj ET
+BT /F1 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 432.00 107.60 Tm (July 2022 - February 2023) Tj ET
 BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 92.60 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 92.60 Tm (Partner with businesses and founders to architect, build, and deploy custom full-stack web) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 79.10 Tm (platforms from initial concept to production.) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 92.60 Tm (Maintained and improved core backend services and API infrastructure, contributing to) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 79.10 Tm (overall platform stability and uptime.) Tj ET
 BT /F1 8 Tf 0.55 0.58 0.63 rg 1 0 0 1 48 26 Tm (Praise Godswill - Full-Stack Software Engineer) Tj ET
 BT /F1 8 Tf 0.55 0.58 0.63 rg 1 0 0 1 502 26 Tm (Page 1 of 2) Tj ET
 endstream
@@ -96,30 +96,30 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
 endobj
 8 0 obj
-<< /Length 7038 >>
+<< /Length 7057 >>
 stream
 BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 788.00 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 788.00 Tm (Engineer backend APIs with Node.js, Express, Next.js Route Handlers, PostgreSQL, and MongoDB) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 774.50 Tm (to power complex CRUD and operational workflows.) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 788.00 Tm (Investigated and resolved production backend bugs in close collaboration with engineering) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 774.50 Tm (teammates.) Tj ET
 BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 757.50 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 757.50 Tm (Build secure multi-role admin dashboards, customer session management, and automated) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 744.00 Tm (transactional email pipelines \(Resend, Nodemailer\).) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 727.00 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 727.00 Tm (Develop responsive, accessible user interfaces in React, Next.js, TypeScript, and Tailwind) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 713.50 Tm (CSS while managing cloud CI/CD deployments on Vercel and Render.) Tj ET
-BT /F2 10.2 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 688.50 Tm (Backend Engineer - Lazerpay \(Remote\)) Tj ET
-BT /F1 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 432.00 688.50 Tm (July 2022 - February 2023) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 673.50 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 673.50 Tm (Maintained and improved core backend services and API infrastructure, contributing to) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 660.00 Tm (overall platform stability and uptime.) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 643.00 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 643.00 Tm (Investigated and resolved production backend bugs in close collaboration with engineering) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 629.50 Tm (teammates.) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 612.50 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 612.50 Tm (Implemented JWT-based authentication workflows and contributed to backend API enhancements.) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 757.50 Tm (Implemented JWT-based authentication workflows and contributed to backend API enhancements.) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 740.50 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 740.50 Tm (Containerized backend services using Docker to standardize local development and deployment) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 727.00 Tm (environments across the team.) Tj ET
+BT /F2 10.2 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 702.00 Tm (Backend Engineer - Confidential Technology Company \(Remote - NDA\)) Tj ET
+BT /F1 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 432.00 702.00 Tm (May 2025 - September 2026) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 687.00 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 687.00 Tm (Designed and maintained scalable backend services and RESTful API endpoints supporting core) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 673.50 Tm (application workflows in a distributed team.) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 656.50 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 656.50 Tm (Implemented secure authentication and authorization layers using JWT and OAuth, enforcing) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 643.00 Tm (strict RBAC and request validation across protected routes.) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 626.00 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 626.00 Tm (Built third-party API integrations and asynchronous data handlers with graceful error) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 612.50 Tm (recovery to ensure reliable service-to-service communication.) Tj ET
 BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 595.50 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 595.50 Tm (Containerized backend services using Docker to standardize local development and deployment) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 582.00 Tm (environments across the team.) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 595.50 Tm (Diagnosed and resolved production bottlenecks and database query defects across relational) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 582.00 Tm (and document data layers.) Tj ET
 0.75 w 0.88 0.9 0.92 RG 48 559.00 m 547 559.00 l S
 BT /F2 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 48.00 543.00 Tm (SELECTED ENGINEERING PROJECTS) Tj ET
 BT /F2 10 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 527.00 Tm (Jay's Food Court - Full-Stack Food Delivery & Logistics Marketplace) Tj ET
@@ -177,11 +177,11 @@ xref
 0000000218 00000 n 
 0000000320 00000 n 
 0000000425 00000 n 
-0000008233 00000 n 
-0000008385 00000 n 
-0000015475 00000 n 
+0000008218 00000 n 
+0000008370 00000 n 
+0000015479 00000 n 
 trailer
 << /Size 10 /Root 1 0 R >>
 startxref
-15627
+15631
 %%EOF

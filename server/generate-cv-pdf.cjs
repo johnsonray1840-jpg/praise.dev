@@ -275,17 +275,6 @@ pdf.addSoftSkillsGrid([
 pdf.addSectionHeader('Professional Experience');
 
 pdf.addRole(
-  'Backend Engineer - Confidential Technology Company (Remote - NDA)',
-  'May 2025 - March 2026',
-  [
-    'Designed and maintained scalable backend services and RESTful API endpoints supporting core application workflows in a distributed team.',
-    'Implemented secure authentication and authorization layers using JWT and OAuth, enforcing strict RBAC and request validation across protected routes.',
-    'Built third-party API integrations and asynchronous data handlers with graceful error recovery to ensure reliable service-to-service communication.',
-    'Diagnosed and resolved production bottlenecks and database query defects across relational and document data layers.',
-  ]
-);
-
-pdf.addRole(
   'Full-Stack Software Engineer - Independent / Freelance Engineering (Remote)',
   '2021 - Present',
   [
@@ -304,6 +293,17 @@ pdf.addRole(
     'Investigated and resolved production backend bugs in close collaboration with engineering teammates.',
     'Implemented JWT-based authentication workflows and contributed to backend API enhancements.',
     'Containerized backend services using Docker to standardize local development and deployment environments across the team.',
+  ]
+);
+
+pdf.addRole(
+  'Backend Engineer - Confidential Technology Company (Remote - NDA)',
+  'May 2025 - September 2026',
+  [
+    'Designed and maintained scalable backend services and RESTful API endpoints supporting core application workflows in a distributed team.',
+    'Implemented secure authentication and authorization layers using JWT and OAuth, enforcing strict RBAC and request validation across protected routes.',
+    'Built third-party API integrations and asynchronous data handlers with graceful error recovery to ensure reliable service-to-service communication.',
+    'Diagnosed and resolved production bottlenecks and database query defects across relational and document data layers.',
   ]
 );
 
