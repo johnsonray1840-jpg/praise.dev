@@ -6,7 +6,7 @@ export const DEFAULT_PROJECTS = [
       '4-sided online food ordering and delivery marketplace featuring role-based dashboards for Customers, Kitchen Staff, Delivery Riders, and Super Admins, online payment checkout, and real-time order lifecycle tracking.',
     techStack: ['Next.js', 'TypeScript', 'Supabase', 'PostgreSQL', 'Tailwind CSS'],
     liveUrl: 'https://jays-food-court.vercel.app',
-    repoUrl: 'https://github.com/456-bytes',
+    repoUrl: 'https://github.com/johnsonray1840-jpg',
     deployedAt: '2026-07-18T12:00:00.000Z',
   },
   {
@@ -16,7 +16,7 @@ export const DEFAULT_PROJECTS = [
       'Immigration, eligibility & crypto wallet platform with dedicated User and Admin CRUD dashboards, automated country travel eligibility checker, AI immigration guidance assistant (50+ topics), integrated crypto deposit wallet, and interactive 3D WebGL globe.',
     techStack: ['Next.js', 'React', 'TypeScript', 'Three.js / WebGL', 'Tailwind CSS'],
     liveUrl: 'https://global-immigration-platform.vercel.app/',
-    repoUrl: 'https://github.com/456-bytes',
+    repoUrl: 'https://github.com/johnsonray1840-jpg',
     deployedAt: '2026-05-14T12:00:00.000Z',
   },
   {
@@ -26,7 +26,7 @@ export const DEFAULT_PROJECTS = [
       'Full-stack automotive dealership inventory and operations platform featuring RBAC admin dashboards, analytics, automated Cloudinary media optimization, and Socket.IO real-time communication.',
     techStack: ['Node.js', 'Express.js', 'MongoDB', 'Socket.IO', 'Cloudinary', 'JWT'],
     liveUrl: 'https://praise-dev-pi.vercel.app/#projects',
-    repoUrl: 'https://github.com/456-bytes',
+    repoUrl: 'https://github.com/johnsonray1840-jpg',
     deployedAt: '2026-03-22T12:00:00.000Z',
   },
   {
@@ -36,7 +36,7 @@ export const DEFAULT_PROJECTS = [
       'Investment programme and admin CRUD system featuring timed investment programme management, user account oversight, automated Vercel serverless cron jobs for ROI tracking, and Resend transactional email alerts.',
     techStack: ['Node.js', 'JavaScript', 'Tailwind CSS', 'Neon PostgreSQL', 'Vercel Cron', 'Resend'],
     liveUrl: 'https://praise-dev-pi.vercel.app/#projects',
-    repoUrl: 'https://github.com/456-bytes',
+    repoUrl: 'https://github.com/johnsonray1840-jpg',
     deployedAt: '2026-01-27T12:00:00.000Z',
   },
 ];

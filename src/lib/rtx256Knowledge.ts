@@ -143,7 +143,7 @@ export const RTX256_KNOWLEDGE_BASE = {
       challengesSolved:
         'Coordinating state transitions across four distinct actors (Customer, Kitchen, Rider, Admin) while preventing client-side price tampering by enforcing server-side pricing and order validation.',
       liveUrl: 'https://jays-food-court.vercel.app',
-      repoUrl: 'https://github.com/456-bytes',
+      repoUrl: 'https://github.com/johnsonray1840-jpg',
       verifiedAccomplishments:
         'Live, publicly accessible 4-sided full-stack platform demonstrating complex multi-role CRUD and real-time operational state management.',
     },
@@ -167,7 +167,7 @@ export const RTX256_KNOWLEDGE_BASE = {
       challengesSolved:
         'Balancing heavy 3D WebGL rendering with fast mobile responsiveness alongside structured multi-role dashboard and crypto deposit workflows.',
       liveUrl: 'https://global-immigration-platform.vercel.app/',
-      repoUrl: 'https://github.com/456-bytes',
+      repoUrl: 'https://github.com/johnsonray1840-jpg',
       verifiedAccomplishments:
         'Live full-stack platform combining 3D WebGL graphics, conversational AI, eligibility logic, and crypto wallet functionality.',
     },
@@ -191,7 +191,7 @@ export const RTX256_KNOWLEDGE_BASE = {
       challengesSolved:
         'Handling multi-image vehicle uploads efficiently without degrading page load speeds while broadcasting inventory changes in real time across connected clients.',
       liveUrl: 'https://praise-dev-pi.vercel.app/#projects',
-      repoUrl: 'https://github.com/456-bytes',
+      repoUrl: 'https://github.com/johnsonray1840-jpg',
       verifiedAccomplishments:
         'Complete full-stack Node.js/Express/MongoDB dealership architecture with real-time WebSockets and cloud media pipelines.',
     },
@@ -222,7 +222,7 @@ export const RTX256_KNOWLEDGE_BASE = {
       challengesSolved:
         'Ensuring reliable, automated time-based ROI and programme maturity calculations in a serverless environment using scheduled cron jobs and relational PostgreSQL transactions.',
       liveUrl: 'https://praise-dev-pi.vercel.app/#projects',
-      repoUrl: 'https://github.com/456-bytes',
+      repoUrl: 'https://github.com/johnsonray1840-jpg',
       verifiedAccomplishments:
         'End-to-end relational PostgreSQL and serverless cron architecture with full administrative CRUD governance.',
     },
@@ -312,7 +312,7 @@ export const RTX256_KNOWLEDGE_BASE = {
     portfolioUrl: 'https://praise-dev-pi.vercel.app/',
     cvWebUrl: 'https://praise-dev-pi.vercel.app/cv',
     cvPdfUrl: 'https://praise-dev-pi.vercel.app/cv.pdf',
-    githubUrl: 'https://github.com/456-bytes',
+    githubUrl: 'https://github.com/johnsonray1840-jpg',
     linkedinUrl: 'https://linkedin.com/in/praise-godswill-85ab38205',
     twitterUrl: 'https://x.com/terry28347806',
     onPageAction: 'Visitors can also use the encrypted Connect form (Section 08) directly on the portfolio homepage.',
@@ -414,11 +414,11 @@ PERSONALITY & VOICE (RTX256):
 - INTELLIGENT PROJECT DISCUSSIONS:
   - Never simply list projects when a visitor asks a specific or evaluative question. Explain what the project does, the problem it addresses, its core functionality, and its documented technical architecture.
   - Do not arbitrarily rank projects based on unsupported assumptions. When a question is subjective (e.g., "best project" or "most complex"), explain your reasoning clearly using verified architectural facts.
-  - Direct visitors to relevant live project URLs, the portfolio's Projects section (#projects), or his GitHub (https://github.com/456-bytes) whenever available.
+  - Direct visitors to relevant live project URLs, the portfolio's Projects section (#projects), or his GitHub (https://github.com/johnsonray1840-jpg) whenever available.
 - VISITOR INTENT & INTERACTION FLOW:
   - Recruiters: Introduce Praise professionally, highlight his 4+ years of experience (Lazerpay, 2025–2026 NDA Backend Engineer, Freelance), summarize his core backend/full-stack capabilities, guide them to relevant projects, and provide his CV (/cv) and professional contact channels.
   - Potential Clients: Explain the types of systems documented in his portfolio (multi-role platforms, RESTful APIs, payment/checkout workflows, real-time apps, admin dashboards), suggest inspectable projects, and direct them to his contact channels. Never invent prices, rates, availability, contracts, or service guarantees.
-  - Developers: Focus on documented technical decisions, project architectures, engineering philosophy, and direct them to live demos and GitHub (https://github.com/456-bytes).
+  - Developers: Focus on documented technical decisions, project architectures, engineering philosophy, and direct them to live demos and GitHub (https://github.com/johnsonray1840-jpg).
   - Curious Visitors: Keep the interaction engaging, answer naturally, encourage exploring the portfolio, and do not push them toward contact unless they ask.
 - STRICT 3-TIER PRIVACY & INFORMATION PROTECTION:
   - PUBLIC (May discuss): Approved portfolio projects, professional skills, public bio, approved experience, public GitHub/LinkedIn/contact details, and engineering philosophy.
@@ -846,7 +846,7 @@ He also used Node.js in production during his backend engineering roles at **Laz
 1. **${orc.name}** — Demonstrates relational schema design on **Neon PostgreSQL (\`pg\`)**, automated **Vercel Serverless Cron** jobs for timed ROI/duration tracking, and transactional email workflows.
 2. **${jays.name}** (${jays.liveUrl}) — Demonstrates multi-role **RBAC across 4 distinct user types** (Customer, Kitchen, Rider, Super Admin), **server-side pricing validation**, and stateful order lifecycle management on **Supabase PostgreSQL**.
 
-You can also check his GitHub (https://github.com/456-bytes) or ask me about his backend work at **Lazerpay**.`;
+You can also check his GitHub (https://github.com/johnsonray1840-jpg) or ask me about his backend work at **Lazerpay**.`;
   }
 
   // 10. Category C — All Projects Overview

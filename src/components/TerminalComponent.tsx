@@ -195,7 +195,7 @@ export default function TerminalComponent() {
         term.writeln(' \x1b[36m✉ Email:\x1b[0m    praisegodswill23@gmail.com');
         term.writeln(' \x1b[36m☎ Phone:\x1b[0m    09018403385');
         term.writeln(' \x1b[36m🔗 LinkedIn:\x1b[0m linkedin.com/in/praise-godswill-85ab38205');
-        term.writeln(' \x1b[36m🐙 GitHub:\x1b[0m   github.com/456-bytes');
+        term.writeln(' \x1b[36m🐙 GitHub:\x1b[0m   github.com/johnsonray1840-jpg');
         return;
       }
 
