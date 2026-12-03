@@ -234,7 +234,7 @@ pdf.addText(
 );
 pdf.y -= 13;
 pdf.addText(
-  'Portfolio: praise-dev-pi.vercel.app   |   GitHub: github.com/456-bytes   |   LinkedIn: linkedin.com/in/praise-godswill-85ab38205',
+  'Portfolio: praise-dev-pi.vercel.app   |   GitHub: github.com/johnsonray1840-jpg   |   LinkedIn: linkedin.com/in/praise-godswill-85ab38205',
   48,
   pdf.y,
   'F1',

@@ -92,12 +92,12 @@ export default function CVPage() {
               </a>
               <span className="text-[#D1D5DB] select-none hidden sm:inline">•</span>
               <a
-                href="https://github.com/456-bytes"
+                href="https://github.com/johnsonray1840-jpg"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-[#111827] underline-offset-4 hover:underline transition-colors"
               >
-                GitHub: github.com/456-bytes
+                GitHub: github.com/johnsonray1840-jpg
               </a>
               <span className="text-[#D1D5DB] select-none hidden sm:inline">•</span>
               <a
