@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [7 0 R 9 0 R] /Count 2 >>
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R] /Count 3 >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
@@ -15,7 +15,7 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<< /Length 7741 >>
+<< /Length 7551 >>
 stream
 BT /F2 21 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 788.00 Tm (PRAISE GODSWILL) Tj ET
 BT /F3 9 Tf 0.42 0.45 0.5 rg 1 0 0 1 338.00 791.00 Tm ("Thoughtfully engineered. Intentionally built.") Tj ET
@@ -24,164 +24,193 @@ BT /F1 9 Tf 0.28 0.32 0.38 rg 1 0 0 1 48.00 755.00 Tm (Lekki Orchid, Lagos, Nige
 BT /F1 8.8 Tf 0.28 0.32 0.38 rg 1 0 0 1 48.00 742.00 Tm (Portfolio: praise-dev-pi.vercel.app   |   GitHub: github.com/johnsonray1840-jpg   |   LinkedIn: linkedin.com/in/praise-godswill-85ab38205) Tj ET
 0.75 w 0.88 0.9 0.92 RG 48 736.00 m 547 736.00 l S
 BT /F2 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 48.00 720.00 Tm (PROFESSIONAL SUMMARY) Tj ET
-BT /F1 9.5 Tf 0.18 0.21 0.26 rg 1 0 0 1 48.00 704.00 Tm (Full-Stack Software Engineer with 4+ years of hands-on experience designing, building, and) Tj ET
-BT /F1 9.5 Tf 0.18 0.21 0.26 rg 1 0 0 1 48.00 689.80 Tm (maintaining production web applications and backend systems. Strong backend foundation in) Tj ET
-BT /F1 9.5 Tf 0.18 0.21 0.26 rg 1 0 0 1 48.00 675.60 Tm (Node.js, Express.js, TypeScript, RESTful APIs, PostgreSQL, and MongoDB, paired with responsive) Tj ET
-BT /F1 9.5 Tf 0.18 0.21 0.26 rg 1 0 0 1 48.00 661.40 Tm (frontend execution in React and Next.js. Proven track record of taking end-to-end technical) Tj ET
-BT /F1 9.5 Tf 0.18 0.21 0.26 rg 1 0 0 1 48.00 647.20 Tm (ownership across remote startup and freelance environments-delivering secure authentication) Tj ET
-BT /F1 9.5 Tf 0.18 0.21 0.26 rg 1 0 0 1 48.00 633.00 Tm (flows, real-time architectures, and containerized cloud deployments. Adaptable, collaborative) Tj ET
-BT /F1 9.5 Tf 0.18 0.21 0.26 rg 1 0 0 1 48.00 618.80 Tm (communicator who thrives in fast-paced distributed teams.) Tj ET
-0.75 w 0.88 0.9 0.92 RG 48 601.60 m 547 601.60 l S
-BT /F2 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 48.00 585.60 Tm (TECHNICAL SKILLS) Tj ET
-BT /F2 9.2 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 569.60 Tm (Languages:) Tj ET
-BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 569.60 Tm (JavaScript \(ES6+\), TypeScript, SQL, HTML5, CSS3) Tj ET
-BT /F2 9.2 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 554.10 Tm (Backend:) Tj ET
-BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 554.10 Tm (Node.js, Express.js, RESTful API Design, Socket.IO, WebSockets, Serverless & Cron) Tj ET
-BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 540.60 Tm (Functions) Tj ET
-BT /F2 9.2 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 525.10 Tm (Frontend:) Tj ET
-BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 525.10 Tm (React, Next.js \(App Router & SSR\), Tailwind CSS, Three.js / WebGL, EJS, Responsive) Tj ET
-BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 511.60 Tm (UI) Tj ET
-BT /F2 9.2 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 496.10 Tm (Databases & Storage:) Tj ET
-BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 496.10 Tm (PostgreSQL \(Neon, Supabase, node-postgres\), MongoDB \(Mongoose\), MySQL, Cloudinary) Tj ET
-BT /F2 9.2 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 480.60 Tm (Auth & Security:) Tj ET
-BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 480.60 Tm (JWT Authentication, OAuth, Role-Based Access Control \(RBAC\), Session Management,) Tj ET
-BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 467.10 Tm (Rate Limiting) Tj ET
-BT /F2 9.2 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 451.60 Tm (DevOps & Tooling:) Tj ET
-BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 451.60 Tm (Docker, AWS, Vercel, Render, Firebase, CI/CD Workflows, Git, GitHub, Postman,) Tj ET
-BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 438.10 Tm (Resend / Nodemailer) Tj ET
-0.75 w 0.88 0.9 0.92 RG 48 424.60 m 547 424.60 l S
-BT /F2 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 48.00 408.60 Tm (CORE SOFT SKILLS & WORK ETHIC) Tj ET
-BT /F2 8.8 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 392.60 Tm (- Active Listening:) Tj ET
-BT /F2 8.8 Tf 0.06 0.09 0.15 rg 1 0 0 1 304.00 392.60 Tm (- Adaptability & Unlearning:) Tj ET
-BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 56.00 380.60 Tm (Translates ambiguous requirements into clear technical specs.) Tj ET
-BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 312.00 380.60 Tm (Quickly adopts modern frameworks as needs evolve.) Tj ET
-BT /F2 8.8 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 365.60 Tm (- Cross-Functional Collaboration:) Tj ET
-BT /F2 8.8 Tf 0.06 0.09 0.15 rg 1 0 0 1 304.00 365.60 Tm (- Continuous Learning:) Tj ET
-BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 56.00 353.60 Tm (Works seamlessly across distributed remote teams.) Tj ET
-BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 312.00 353.60 Tm (Masters new technologies to solve novel problems.) Tj ET
-BT /F2 8.8 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 338.60 Tm (- End-to-End Ownership:) Tj ET
-BT /F2 8.8 Tf 0.06 0.09 0.15 rg 1 0 0 1 304.00 338.60 Tm (- Proactive Problem-Solving:) Tj ET
-BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 56.00 326.60 Tm (Accountable from schema design through deployment.) Tj ET
-BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 312.00 326.60 Tm (Isolates root causes calmly under pressure.) Tj ET
-BT /F2 8.8 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 311.60 Tm (- Clear Technical Communication:) Tj ET
-BT /F2 8.8 Tf 0.06 0.09 0.15 rg 1 0 0 1 304.00 311.60 Tm (- Growth Mindset:) Tj ET
-BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 56.00 299.60 Tm (Documents APIs and logic concisely.) Tj ET
-BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 312.00 299.60 Tm (Receptive to code reviews and architectural feedback.) Tj ET
-0.75 w 0.88 0.9 0.92 RG 48 284.60 m 547 284.60 l S
-BT /F2 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 48.00 268.60 Tm (PROFESSIONAL EXPERIENCE) Tj ET
-BT /F2 10.2 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 252.60 Tm (Full-Stack Software Engineer - Independent / Freelance Engineering \(Remote\)) Tj ET
-BT /F1 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 482.60 252.60 Tm (2021 - Present) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 237.60 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 237.60 Tm (Partner with businesses and founders to architect, build, and deploy custom full-stack web) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 224.10 Tm (platforms from initial concept to production.) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 207.10 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 207.10 Tm (Engineer backend APIs with Node.js, Express, Next.js Route Handlers, PostgreSQL, and MongoDB) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 193.60 Tm (to power complex CRUD and operational workflows.) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 176.60 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 176.60 Tm (Build secure multi-role admin dashboards, customer session management, and automated) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 163.10 Tm (transactional email pipelines \(Resend, Nodemailer\).) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 146.10 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 146.10 Tm (Develop responsive, accessible user interfaces in React, Next.js, TypeScript, and Tailwind) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 132.60 Tm (CSS while managing cloud CI/CD deployments on Vercel and Render.) Tj ET
-BT /F2 10.2 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 107.60 Tm (Backend Engineer - Lazerpay \(Remote\)) Tj ET
-BT /F1 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 432.00 107.60 Tm (July 2022 - February 2023) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 92.60 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 92.60 Tm (Maintained and improved core backend services and API infrastructure, contributing to) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 79.10 Tm (overall platform stability and uptime.) Tj ET
+BT /F1 9.5 Tf 0.18 0.21 0.26 rg 1 0 0 1 48.00 704.00 Tm (Full-Stack Software Engineer with 4.5+ years of hands-on experience designing, building, and) Tj ET
+BT /F1 9.5 Tf 0.18 0.21 0.26 rg 1 0 0 1 48.00 689.80 Tm (maintaining production web applications, financial systems, and distributed backend) Tj ET
+BT /F1 9.5 Tf 0.18 0.21 0.26 rg 1 0 0 1 48.00 675.60 Tm (architectures. Strong backend foundation in Node.js, NestJS, Express.js, TypeScript, FastAPI,) Tj ET
+BT /F1 9.5 Tf 0.18 0.21 0.26 rg 1 0 0 1 48.00 661.40 Tm (RESTful APIs, PostgreSQL, MySQL, and MongoDB, paired with responsive frontend execution in) Tj ET
+BT /F1 9.5 Tf 0.18 0.21 0.26 rg 1 0 0 1 48.00 647.20 Tm (React and Next.js. Proven track record of end-to-end technical ownership across remote startup) Tj ET
+BT /F1 9.5 Tf 0.18 0.21 0.26 rg 1 0 0 1 48.00 633.00 Tm (\(Lazerpay\) and independent engineering environments-delivering atomic double-entry ledgers,) Tj ET
+BT /F1 9.5 Tf 0.18 0.21 0.26 rg 1 0 0 1 48.00 618.80 Tm (secure JWT/OAuth/RBAC authentication flows, real-time Socket.IO architectures, and) Tj ET
+BT /F1 9.5 Tf 0.18 0.21 0.26 rg 1 0 0 1 48.00 604.60 Tm (containerized cloud deployments.) Tj ET
+0.75 w 0.88 0.9 0.92 RG 48 587.40 m 547 587.40 l S
+BT /F2 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 48.00 571.40 Tm (TECHNICAL SKILLS) Tj ET
+BT /F2 9.2 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 555.40 Tm (Languages:) Tj ET
+BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 555.40 Tm (TypeScript, JavaScript \(ES6+\), Python, SQL, HTML5, CSS3) Tj ET
+BT /F2 9.2 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 539.90 Tm (Backend & Architecture:) Tj ET
+BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 539.90 Tm (Node.js, NestJS, Express.js, FastAPI, RESTful API Design, Socket.IO, WebSockets,) Tj ET
+BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 526.40 Tm (Celery, Serverless & Cron Functions) Tj ET
+BT /F2 9.2 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 510.90 Tm (Frontend:) Tj ET
+BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 510.90 Tm (React, Next.js \(App Router & SSR\), Tailwind CSS, Three.js / WebGL, EJS, Responsive) Tj ET
+BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 497.40 Tm (& Accessible UI) Tj ET
+BT /F2 9.2 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 481.90 Tm (Databases & ORM:) Tj ET
+BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 481.90 Tm (PostgreSQL \(Neon, Supabase\), MySQL 8, MongoDB \(Mongoose\), Redis, Prisma ORM,) Tj ET
+BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 468.40 Tm (SQLAlchemy, Cloudinary) Tj ET
+BT /F2 9.2 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 452.90 Tm (Auth & Security:) Tj ET
+BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 452.90 Tm (JWT Authentication, OAuth 2.0, Role-Based Access Control \(RBAC\), OWASP Security) Tj ET
+BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 439.40 Tm (Controls, Idempotency & Rate Limiting) Tj ET
+BT /F2 9.2 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 423.90 Tm (DevOps & Tooling:) Tj ET
+BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 423.90 Tm (Docker, AWS, Vercel, Render, Firebase, CI/CD Workflows, Git, GitHub, Postman,) Tj ET
+BT /F1 9.2 Tf 0.22 0.25 0.31 rg 1 0 0 1 163.00 410.40 Tm (Resend / Nodemailer) Tj ET
+0.75 w 0.88 0.9 0.92 RG 48 396.90 m 547 396.90 l S
+BT /F2 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 48.00 380.90 Tm (CORE SOFT SKILLS & WORK ETHIC) Tj ET
+BT /F2 8.8 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 364.90 Tm (- Active Listening:) Tj ET
+BT /F2 8.8 Tf 0.06 0.09 0.15 rg 1 0 0 1 304.00 364.90 Tm (- Adaptability & Unlearning:) Tj ET
+BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 56.00 352.90 Tm (Translates ambiguous requirements into clear technical specs.) Tj ET
+BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 312.00 352.90 Tm (Quickly adopts modern frameworks as needs evolve.) Tj ET
+BT /F2 8.8 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 337.90 Tm (- Cross-Functional Collaboration:) Tj ET
+BT /F2 8.8 Tf 0.06 0.09 0.15 rg 1 0 0 1 304.00 337.90 Tm (- Continuous Learning:) Tj ET
+BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 56.00 325.90 Tm (Works seamlessly across distributed remote teams.) Tj ET
+BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 312.00 325.90 Tm (Masters new technologies to solve novel problems.) Tj ET
+BT /F2 8.8 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 310.90 Tm (- End-to-End Ownership:) Tj ET
+BT /F2 8.8 Tf 0.06 0.09 0.15 rg 1 0 0 1 304.00 310.90 Tm (- Proactive Problem-Solving:) Tj ET
+BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 56.00 298.90 Tm (Accountable from schema design through deployment.) Tj ET
+BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 312.00 298.90 Tm (Isolates root causes calmly under pressure.) Tj ET
+BT /F2 8.8 Tf 0.06 0.09 0.15 rg 1 0 0 1 48.00 283.90 Tm (- Clear Technical Communication:) Tj ET
+BT /F2 8.8 Tf 0.06 0.09 0.15 rg 1 0 0 1 304.00 283.90 Tm (- Growth Mindset:) Tj ET
+BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 56.00 271.90 Tm (Documents APIs and logic concisely.) Tj ET
+BT /F1 8.7 Tf 0.24 0.27 0.33 rg 1 0 0 1 312.00 271.90 Tm (Receptive to code reviews and architectural feedback.) Tj ET
+0.75 w 0.88 0.9 0.92 RG 48 256.90 m 547 256.90 l S
+BT /F2 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 48.00 240.90 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+BT /F2 10.2 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 224.90 Tm (Full-Stack Software Engineer - Independent / Freelance Engineering \(Remote\)) Tj ET
+BT /F1 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 482.60 224.90 Tm (2021 - Present) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 209.90 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 209.90 Tm (Partner with businesses and founders to architect, build, and deploy custom full-stack web) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 196.40 Tm (platforms from initial concept to production.) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 179.40 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 179.40 Tm (Engineer backend APIs with Node.js, NestJS, Express, Next.js Route Handlers, PostgreSQL,) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 165.90 Tm (MySQL, and MongoDB to power complex CRUD and financial/operational workflows.) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 148.90 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 148.90 Tm (Build secure multi-role admin dashboards, customer session management, and automated) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 135.40 Tm (transactional email pipelines \(Resend, Nodemailer\).) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 118.40 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 118.40 Tm (Develop responsive, accessible user interfaces in React, Next.js, TypeScript, and Tailwind) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 104.90 Tm (CSS while managing cloud CI/CD deployments on Vercel, Render, and Docker.) Tj ET
 BT /F1 8 Tf 0.55 0.58 0.63 rg 1 0 0 1 48 26 Tm (Praise Godswill - Full-Stack Software Engineer) Tj ET
-BT /F1 8 Tf 0.55 0.58 0.63 rg 1 0 0 1 502 26 Tm (Page 1 of 2) Tj ET
+BT /F1 8 Tf 0.55 0.58 0.63 rg 1 0 0 1 502 26 Tm (Page 1 of 3) Tj ET
 endstream
 endobj
 7 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
 endobj
 8 0 obj
-<< /Length 7057 >>
+<< /Length 7832 >>
 stream
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 788.00 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 788.00 Tm (Investigated and resolved production backend bugs in close collaboration with engineering) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 774.50 Tm (teammates.) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 757.50 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 757.50 Tm (Implemented JWT-based authentication workflows and contributed to backend API enhancements.) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 740.50 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 740.50 Tm (Containerized backend services using Docker to standardize local development and deployment) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 727.00 Tm (environments across the team.) Tj ET
-BT /F2 10.2 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 702.00 Tm (Backend Engineer - Confidential Technology Company \(Remote - NDA\)) Tj ET
-BT /F1 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 432.00 702.00 Tm (May 2025 - September 2026) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 687.00 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 687.00 Tm (Designed and maintained scalable backend services and RESTful API endpoints supporting core) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 673.50 Tm (application workflows in a distributed team.) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 656.50 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 656.50 Tm (Implemented secure authentication and authorization layers using JWT and OAuth, enforcing) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 643.00 Tm (strict RBAC and request validation across protected routes.) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 626.00 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 626.00 Tm (Built third-party API integrations and asynchronous data handlers with graceful error) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 612.50 Tm (recovery to ensure reliable service-to-service communication.) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 595.50 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 595.50 Tm (Diagnosed and resolved production bottlenecks and database query defects across relational) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 582.00 Tm (and document data layers.) Tj ET
-0.75 w 0.88 0.9 0.92 RG 48 559.00 m 547 559.00 l S
-BT /F2 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 48.00 543.00 Tm (SELECTED ENGINEERING PROJECTS) Tj ET
-BT /F2 10 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 527.00 Tm (Jay's Food Court - Full-Stack Food Delivery & Logistics Marketplace) Tj ET
-BT /F1 8.5 Tf 0.11 0.3 0.85 rg 1 0 0 1 432.60 527.00 Tm (jays-food-court.vercel.app) Tj ET
-BT /F3 8.7 Tf 0.38 0.42 0.48 rg 1 0 0 1 48.00 513.50 Tm (Stack: Next.js, TypeScript, Supabase, PostgreSQL, Tailwind CSS) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 499.00 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 499.00 Tm (Architected a 4-sided online food ordering and delivery platform featuring dedicated,) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 485.50 Tm (role-based dashboards for Customers, Kitchen Staff, Delivery Riders, and Super Admins.) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 468.50 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 468.50 Tm (Implemented secure online payment checkout, server-side pricing validation, and real-time) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 455.00 Tm (order lifecycle tracking across customer placement, kitchen prep queues, rider dispatch, and) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 441.50 Tm (administrative oversight.) Tj ET
-BT /F2 10 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 416.50 Tm (Global Citizen Immigration Platform - Immigration, Eligibility & Crypto Wallet Platform) Tj ET
-BT /F1 8.5 Tf 0.11 0.3 0.85 rg 1 0 0 1 379.80 416.50 Tm (global-immigration-platform.vercel.app) Tj ET
-BT /F3 8.7 Tf 0.38 0.42 0.48 rg 1 0 0 1 48.00 403.00 Tm (Stack: Next.js, React, TypeScript, Three.js / WebGL, Tailwind CSS) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 388.50 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 388.50 Tm (Engineered dedicated User and Admin dashboards featuring full administrative CRUD controls,) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 375.00 Tm (an automated country travel eligibility checker, and an AI immigration guidance assistant) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 361.50 Tm (\(50+ topics\).) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 344.50 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 344.50 Tm (Built an integrated user wallet module supporting cryptocurrency deposits alongside an) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 331.00 Tm (interactive 3D WebGL globe optimized across desktop and mobile devices.) Tj ET
-BT /F2 10 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 306.00 Tm (Lone Star Autos - Full-Stack Automotive Dealership Platform) Tj ET
-BT /F3 8.7 Tf 0.38 0.42 0.48 rg 1 0 0 1 48.00 292.50 Tm (Stack: Node.js, Express.js, MongoDB, Socket.IO, Cloudinary, JWT) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 278.00 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 278.00 Tm (Built a dealership inventory and operations platform featuring RBAC admin dashboards,) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 264.50 Tm (analytics, and automated Cloudinary media optimization.) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 247.50 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 247.50 Tm (Integrated Socket.IO for real-time communication and live inventory state updates.) Tj ET
-BT /F2 10 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 222.50 Tm (ORC Investment Platform - Investment Programme & Admin System) Tj ET
-BT /F3 8.7 Tf 0.38 0.42 0.48 rg 1 0 0 1 48.00 209.00 Tm (Stack: Node.js, JavaScript, Tailwind CSS, Neon PostgreSQL, Vercel Cron, Resend) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 194.50 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 194.50 Tm (Developed user investment workflows and an admin CRUD portal to manage timed investment) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 181.00 Tm (programmes and user accounts.) Tj ET
-BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 164.00 Tm (-) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 164.00 Tm (Implemented automated Vercel serverless cron jobs for programme duration/ROI tracking and) Tj ET
-BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 150.50 Tm (transactional email alerts.) Tj ET
-0.75 w 0.88 0.9 0.92 RG 48 127.50 m 547 127.50 l S
-BT /F2 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 48.00 111.50 Tm (EDUCATION) Tj ET
-BT /F2 9.8 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 95.50 Tm (Bachelor of Science \(B.Sc.\) in Accounting - Nnamdi Azikiwe University \(UNIZIK\)) Tj ET
-BT /F1 9 Tf 0.42 0.45 0.5 rg 1 0 0 1 495.00 95.50 Tm (2021 - 2025) Tj ET
+BT /F2 10.2 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 788.00 Tm (Backend Engineer - Lazerpay \(Remote\)) Tj ET
+BT /F1 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 432.00 788.00 Tm (July 2022 - February 2023) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 773.00 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 773.00 Tm (Maintained and improved core backend services and API infrastructure, contributing to) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 759.50 Tm (overall platform stability and uptime.) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 742.50 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 742.50 Tm (Investigated and resolved production backend bugs in close collaboration with engineering) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 729.00 Tm (teammates.) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 712.00 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 712.00 Tm (Implemented JWT-based authentication workflows and contributed to backend API enhancements.) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 695.00 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 695.00 Tm (Containerized backend services using Docker to standardize local development and deployment) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 681.50 Tm (environments across the team.) Tj ET
+BT /F2 10.2 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 656.50 Tm (Backend Engineer - Confidential Technology Company \(Remote - NDA\)) Tj ET
+BT /F1 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 432.00 656.50 Tm (May 2025 - September 2026) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 641.50 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 641.50 Tm (Designed and maintained scalable backend services and RESTful API endpoints supporting core) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 628.00 Tm (application workflows in a distributed team.) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 611.00 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 611.00 Tm (Implemented secure authentication and authorization layers using JWT and OAuth, enforcing) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 597.50 Tm (strict RBAC and request validation across protected routes.) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 580.50 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 580.50 Tm (Built third-party API integrations and asynchronous data handlers with graceful error) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 567.00 Tm (recovery to ensure reliable service-to-service communication.) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 550.00 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 550.00 Tm (Diagnosed and resolved production bottlenecks and database query defects across relational) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 536.50 Tm (and document data layers.) Tj ET
+0.75 w 0.88 0.9 0.92 RG 48 513.50 m 547 513.50 l S
+BT /F2 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 48.00 497.50 Tm (SELECTED ENGINEERING PROJECTS) Tj ET
+BT /F2 10 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 481.50 Tm (Silverhawk Digital Banking Platform - Institutional Retail & Corporate Banking Core) Tj ET
+BT /F1 8.5 Tf 0.11 0.3 0.85 rg 1 0 0 1 353.40 481.50 Tm (github.com/johnsonray1840-jpg/silverhawkbank) Tj ET
+BT /F3 8.7 Tf 0.38 0.42 0.48 rg 1 0 0 1 48.00 468.00 Tm (Stack: NestJS, TypeScript, Prisma ORM, MySQL 8, Socket.IO, Docker) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 453.50 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 453.50 Tm (Engineered an institutional-grade digital banking core across 35+ NestJS domain modules) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 440.00 Tm (around an atomic double-entry general ledger \(Decimal.js\) and idempotent transaction) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 426.50 Tm (interceptors for internal transfers, FX wires, loans, cards, escrow, and payroll.) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 409.50 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 409.50 Tm (Enforced OWASP-aligned security headers, JWT + granular RBAC permission guards, real-time) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 396.00 Tm (Socket.IO notifications, a Customer Banking Portal, and an Executive Admin & Compliance) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 382.50 Tm (Console.) Tj ET
+BT /F2 10 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 357.50 Tm (AutoJobHunt AI - Autonomous AI Job Acquisition & Operations Platform) Tj ET
+BT /F1 8.5 Tf 0.11 0.3 0.85 rg 1 0 0 1 344.60 357.50 Tm (github.com/johnsonray1840-jpg/auto-jobhunt-bot) Tj ET
+BT /F3 8.7 Tf 0.38 0.42 0.48 rg 1 0 0 1 48.00 344.00 Tm (Stack: Next.js, TypeScript, Python, FastAPI, PostgreSQL, Redis, Celery, Docker, Gemini AI) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 329.50 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 329.50 Tm (Architected a multi-container recruitment platform combining Next.js, FastAPI, PostgreSQL,) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 316.00 Tm (Redis, and Celery workers/scheduler for bounded async job discovery, URL verification, and) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 302.50 Tm (SHA-256 cross-source deduplication.) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 285.50 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 285.50 Tm (Implemented structured Gemini AI suitability scoring, automated PDF CV & cover-letter) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 272.00 Tm (generation, Fernet-encrypted Gmail OAuth reply classification, and Telegram operational) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 258.50 Tm (alerts.) Tj ET
+BT /F2 10 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 233.50 Tm (Jay's Food Court - Full-Stack Food Delivery & Logistics Marketplace) Tj ET
+BT /F1 8.5 Tf 0.11 0.3 0.85 rg 1 0 0 1 432.60 233.50 Tm (jays-food-court.vercel.app) Tj ET
+BT /F3 8.7 Tf 0.38 0.42 0.48 rg 1 0 0 1 48.00 220.00 Tm (Stack: Next.js, TypeScript, Supabase, PostgreSQL, Tailwind CSS) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 205.50 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 205.50 Tm (Architected a 4-sided online food ordering and delivery platform featuring dedicated,) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 192.00 Tm (role-based dashboards for Customers, Kitchen Staff, Delivery Riders, and Super Admins.) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 175.00 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 175.00 Tm (Implemented secure online payment checkout, server-side pricing validation, and real-time) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 161.50 Tm (order lifecycle tracking across customer placement, kitchen prep queues, rider dispatch, and) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 148.00 Tm (administrative oversight.) Tj ET
+BT /F2 10 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 123.00 Tm (Global Citizen Immigration Platform - Immigration, Eligibility & Crypto Wallet Platform) Tj ET
+BT /F1 8.5 Tf 0.11 0.3 0.85 rg 1 0 0 1 379.80 123.00 Tm (global-immigration-platform.vercel.app) Tj ET
+BT /F3 8.7 Tf 0.38 0.42 0.48 rg 1 0 0 1 48.00 109.50 Tm (Stack: Next.js, React, TypeScript, Three.js / WebGL, Tailwind CSS) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 95.00 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 95.00 Tm (Engineered dedicated User and Admin dashboards featuring full administrative CRUD controls,) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 81.50 Tm (an automated country travel eligibility checker, and an AI immigration guidance assistant) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 68.00 Tm (\(50+ topics\).) Tj ET
 BT /F1 8 Tf 0.55 0.58 0.63 rg 1 0 0 1 48 26 Tm (Praise Godswill - Full-Stack Software Engineer) Tj ET
-BT /F1 8 Tf 0.55 0.58 0.63 rg 1 0 0 1 502 26 Tm (Page 2 of 2) Tj ET
+BT /F1 8 Tf 0.55 0.58 0.63 rg 1 0 0 1 502 26 Tm (Page 2 of 3) Tj ET
 endstream
 endobj
 9 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
 endobj
+10 0 obj
+<< /Length 1748 >>
+stream
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 788.00 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 788.00 Tm (Built an integrated user wallet module supporting cryptocurrency deposits alongside an) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 774.50 Tm (interactive 3D WebGL globe optimized across desktop and mobile devices.) Tj ET
+BT /F2 10 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 749.50 Tm (ORC Investment Platform - Investment Programme & Admin System) Tj ET
+BT /F3 8.7 Tf 0.38 0.42 0.48 rg 1 0 0 1 48.00 736.00 Tm (Stack: Node.js, JavaScript, Tailwind CSS, Neon PostgreSQL, Vercel Cron, Resend) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 721.50 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 721.50 Tm (Developed user investment workflows and an admin CRUD portal to manage timed investment) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 708.00 Tm (programmes and user accounts.) Tj ET
+BT /F2 9.2 Tf 0.4 0.45 0.52 rg 1 0 0 1 52.00 691.00 Tm (-) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 691.00 Tm (Implemented automated Vercel serverless cron jobs for programme duration/ROI tracking and) Tj ET
+BT /F1 9.3 Tf 0.2 0.23 0.28 rg 1 0 0 1 63.00 677.50 Tm (transactional email alerts.) Tj ET
+0.75 w 0.88 0.9 0.92 RG 48 654.50 m 547 654.50 l S
+BT /F2 8.8 Tf 0.42 0.45 0.5 rg 1 0 0 1 48.00 638.50 Tm (EDUCATION) Tj ET
+BT /F2 9.8 Tf 0.04 0.06 0.1 rg 1 0 0 1 48.00 622.50 Tm (Bachelor of Science \(B.Sc.\) in Accounting - Nnamdi Azikiwe University \(UNIZIK\)) Tj ET
+BT /F1 9 Tf 0.42 0.45 0.5 rg 1 0 0 1 495.00 622.50 Tm (2021 - 2025) Tj ET
+BT /F1 8 Tf 0.55 0.58 0.63 rg 1 0 0 1 48 26 Tm (Praise Godswill - Full-Stack Software Engineer) Tj ET
+BT /F1 8 Tf 0.55 0.58 0.63 rg 1 0 0 1 502 26 Tm (Page 3 of 3) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
 xref
-0 10
+0 12
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000121 00000 n 
-0000000218 00000 n 
-0000000320 00000 n 
-0000000425 00000 n 
-0000008218 00000 n 
-0000008370 00000 n 
-0000015479 00000 n 
+0000000128 00000 n 
+0000000225 00000 n 
+0000000327 00000 n 
+0000000432 00000 n 
+0000008035 00000 n 
+0000008187 00000 n 
+0000016071 00000 n 
+0000016223 00000 n 
+0000018024 00000 n 
 trailer
-<< /Size 10 /Root 1 0 R >>
+<< /Size 12 /Root 1 0 R >>
 startxref
-15631
+18178
 %%EOF

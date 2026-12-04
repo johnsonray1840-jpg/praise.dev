@@ -246,16 +246,16 @@ pdf.y -= 8;
 // 2. PROFESSIONAL SUMMARY
 pdf.addSectionHeader('Professional Summary');
 pdf.addParagraph(
-  'Full-Stack Software Engineer with 4+ years of hands-on experience designing, building, and maintaining production web applications and backend systems. Strong backend foundation in Node.js, Express.js, TypeScript, RESTful APIs, PostgreSQL, and MongoDB, paired with responsive frontend execution in React and Next.js. Proven track record of taking end-to-end technical ownership across remote startup and freelance environments-delivering secure authentication flows, real-time architectures, and containerized cloud deployments. Adaptable, collaborative communicator who thrives in fast-paced distributed teams.'
+  'Full-Stack Software Engineer with 4.5+ years of hands-on experience designing, building, and maintaining production web applications, financial systems, and distributed backend architectures. Strong backend foundation in Node.js, NestJS, Express.js, TypeScript, FastAPI, RESTful APIs, PostgreSQL, MySQL, and MongoDB, paired with responsive frontend execution in React and Next.js. Proven track record of end-to-end technical ownership across remote startup (Lazerpay) and independent engineering environments-delivering atomic double-entry ledgers, secure JWT/OAuth/RBAC authentication flows, real-time Socket.IO architectures, and containerized cloud deployments.'
 );
 
 // 3. TECHNICAL SKILLS
 pdf.addSectionHeader('Technical Skills');
-pdf.addSkillRow('Languages', 'JavaScript (ES6+), TypeScript, SQL, HTML5, CSS3');
-pdf.addSkillRow('Backend', 'Node.js, Express.js, RESTful API Design, Socket.IO, WebSockets, Serverless & Cron Functions');
-pdf.addSkillRow('Frontend', 'React, Next.js (App Router & SSR), Tailwind CSS, Three.js / WebGL, EJS, Responsive UI');
-pdf.addSkillRow('Databases & Storage', 'PostgreSQL (Neon, Supabase, node-postgres), MongoDB (Mongoose), MySQL, Cloudinary');
-pdf.addSkillRow('Auth & Security', 'JWT Authentication, OAuth, Role-Based Access Control (RBAC), Session Management, Rate Limiting');
+pdf.addSkillRow('Languages', 'TypeScript, JavaScript (ES6+), Python, SQL, HTML5, CSS3');
+pdf.addSkillRow('Backend & Architecture', 'Node.js, NestJS, Express.js, FastAPI, RESTful API Design, Socket.IO, WebSockets, Celery, Serverless & Cron Functions');
+pdf.addSkillRow('Frontend', 'React, Next.js (App Router & SSR), Tailwind CSS, Three.js / WebGL, EJS, Responsive & Accessible UI');
+pdf.addSkillRow('Databases & ORM', 'PostgreSQL (Neon, Supabase), MySQL 8, MongoDB (Mongoose), Redis, Prisma ORM, SQLAlchemy, Cloudinary');
+pdf.addSkillRow('Auth & Security', 'JWT Authentication, OAuth 2.0, Role-Based Access Control (RBAC), OWASP Security Controls, Idempotency & Rate Limiting');
 pdf.addSkillRow('DevOps & Tooling', 'Docker, AWS, Vercel, Render, Firebase, CI/CD Workflows, Git, GitHub, Postman, Resend / Nodemailer');
 
 // 4. CORE SOFT SKILLS & WORK ETHIC
@@ -279,9 +279,9 @@ pdf.addRole(
   '2021 - Present',
   [
     'Partner with businesses and founders to architect, build, and deploy custom full-stack web platforms from initial concept to production.',
-    'Engineer backend APIs with Node.js, Express, Next.js Route Handlers, PostgreSQL, and MongoDB to power complex CRUD and operational workflows.',
+    'Engineer backend APIs with Node.js, NestJS, Express, Next.js Route Handlers, PostgreSQL, MySQL, and MongoDB to power complex CRUD and financial/operational workflows.',
     'Build secure multi-role admin dashboards, customer session management, and automated transactional email pipelines (Resend, Nodemailer).',
-    'Develop responsive, accessible user interfaces in React, Next.js, TypeScript, and Tailwind CSS while managing cloud CI/CD deployments on Vercel and Render.',
+    'Develop responsive, accessible user interfaces in React, Next.js, TypeScript, and Tailwind CSS while managing cloud CI/CD deployments on Vercel, Render, and Docker.',
   ]
 );
 
@@ -311,6 +311,26 @@ pdf.addRole(
 pdf.addSectionHeader('Selected Engineering Projects');
 
 pdf.addProject(
+  'Silverhawk Digital Banking Platform - Institutional Retail & Corporate Banking Core',
+  'github.com/johnsonray1840-jpg/silverhawkbank',
+  'Stack: NestJS, TypeScript, Prisma ORM, MySQL 8, Socket.IO, Docker',
+  [
+    'Engineered an institutional-grade digital banking core across 35+ NestJS domain modules around an atomic double-entry general ledger (Decimal.js) and idempotent transaction interceptors for internal transfers, FX wires, loans, cards, escrow, and payroll.',
+    'Enforced OWASP-aligned security headers, JWT + granular RBAC permission guards, real-time Socket.IO notifications, a Customer Banking Portal, and an Executive Admin & Compliance Console.',
+  ]
+);
+
+pdf.addProject(
+  'AutoJobHunt AI - Autonomous AI Job Acquisition & Operations Platform',
+  'github.com/johnsonray1840-jpg/auto-jobhunt-bot',
+  'Stack: Next.js, TypeScript, Python, FastAPI, PostgreSQL, Redis, Celery, Docker, Gemini AI',
+  [
+    'Architected a multi-container recruitment platform combining Next.js, FastAPI, PostgreSQL, Redis, and Celery workers/scheduler for bounded async job discovery, URL verification, and SHA-256 cross-source deduplication.',
+    'Implemented structured Gemini AI suitability scoring, automated PDF CV & cover-letter generation, Fernet-encrypted Gmail OAuth reply classification, and Telegram operational alerts.',
+  ]
+);
+
+pdf.addProject(
   "Jay's Food Court - Full-Stack Food Delivery & Logistics Marketplace",
   'jays-food-court.vercel.app',
   'Stack: Next.js, TypeScript, Supabase, PostgreSQL, Tailwind CSS',
@@ -327,16 +347,6 @@ pdf.addProject(
   [
     'Engineered dedicated User and Admin dashboards featuring full administrative CRUD controls, an automated country travel eligibility checker, and an AI immigration guidance assistant (50+ topics).',
     'Built an integrated user wallet module supporting cryptocurrency deposits alongside an interactive 3D WebGL globe optimized across desktop and mobile devices.',
-  ]
-);
-
-pdf.addProject(
-  'Lone Star Autos - Full-Stack Automotive Dealership Platform',
-  '',
-  'Stack: Node.js, Express.js, MongoDB, Socket.IO, Cloudinary, JWT',
-  [
-    'Built a dealership inventory and operations platform featuring RBAC admin dashboards, analytics, and automated Cloudinary media optimization.',
-    'Integrated Socket.IO for real-time communication and live inventory state updates.',
   ]
 );
 

@@ -120,12 +120,12 @@ export default function CVPage() {
               Professional Summary
             </h2>
             <p className="text-sm sm:text-[15px] text-[#374151] leading-[1.85]">
-              Full-Stack Software Engineer with 4+ years of hands-on experience designing, building, and maintaining production web applications and backend systems. Strong backend foundation in{' '}
+              Full-Stack Software Engineer with 4.5+ years of hands-on experience designing, building, and maintaining production web applications, financial systems, and distributed backend architectures. Strong backend foundation in{' '}
               <strong className="font-semibold text-[#111827]">
-                Node.js, Express.js, TypeScript, RESTful APIs, PostgreSQL, and MongoDB
+                Node.js, NestJS, Express.js, TypeScript, FastAPI, RESTful APIs, PostgreSQL, MySQL, and MongoDB
               </strong>
               , paired with responsive frontend execution in{' '}
-              <strong className="font-semibold text-[#111827]">React and Next.js</strong>. Proven track record of taking end-to-end technical ownership across remote startup and freelance environments—delivering secure authentication flows, real-time architectures, and containerized cloud deployments. Adaptable, collaborative communicator who thrives in fast-paced distributed teams.
+              <strong className="font-semibold text-[#111827]">React and Next.js</strong>. Proven track record of end-to-end technical ownership across remote startup (<strong className="font-semibold text-[#111827]">Lazerpay</strong>) and independent engineering environments—delivering atomic double-entry ledgers, secure JWT/OAuth/RBAC authentication flows, real-time Socket.IO architectures, and containerized cloud deployments.
             </p>
           </section>
 
@@ -144,16 +144,16 @@ export default function CVPage() {
                   Languages
                 </h3>
                 <p className="text-sm text-[#374151] leading-relaxed">
-                  JavaScript (ES6+), TypeScript, SQL, HTML5, CSS3
+                  TypeScript, JavaScript (ES6+), Python, SQL, HTML5, CSS3
                 </p>
               </div>
 
               <div className="p-4 rounded-xl bg-[#F9FAFB] border border-[#F3F4F6]">
                 <h3 className="text-xs font-mono font-bold uppercase tracking-wider text-[#111827] mb-1.5">
-                  Backend
+                  Backend &amp; Architecture
                 </h3>
                 <p className="text-sm text-[#374151] leading-relaxed">
-                  Node.js, Express.js, RESTful API Design, Socket.IO, WebSockets, Serverless &amp; Cron Functions
+                  Node.js, NestJS, Express.js, FastAPI, RESTful API Design, Socket.IO, WebSockets, Celery, Serverless &amp; Cron Functions
                 </p>
               </div>
 
@@ -162,16 +162,16 @@ export default function CVPage() {
                   Frontend
                 </h3>
                 <p className="text-sm text-[#374151] leading-relaxed">
-                  React, Next.js (App Router &amp; SSR), Tailwind CSS, Three.js / WebGL, EJS, Responsive UI
+                  React, Next.js (App Router &amp; SSR), Tailwind CSS, Three.js / WebGL, EJS, Responsive &amp; Accessible UI
                 </p>
               </div>
 
               <div className="p-4 rounded-xl bg-[#F9FAFB] border border-[#F3F4F6]">
                 <h3 className="text-xs font-mono font-bold uppercase tracking-wider text-[#111827] mb-1.5">
-                  Databases &amp; Storage
+                  Databases &amp; ORM
                 </h3>
                 <p className="text-sm text-[#374151] leading-relaxed">
-                  PostgreSQL (Neon, Supabase, node-postgres), MongoDB (Mongoose), MySQL, Cloudinary
+                  PostgreSQL (Neon, Supabase), MySQL 8, MongoDB (Mongoose), Redis, Prisma ORM, SQLAlchemy, Cloudinary
                 </p>
               </div>
 
@@ -180,7 +180,7 @@ export default function CVPage() {
                   Auth &amp; Security
                 </h3>
                 <p className="text-sm text-[#374151] leading-relaxed">
-                  JWT Authentication, OAuth, Role-Based Access Control (RBAC), Session Management, Rate Limiting
+                  JWT Authentication, OAuth 2.0, Role-Based Access Control (RBAC), OWASP Security Controls, Idempotency &amp; Rate Limiting
                 </p>
               </div>
 
@@ -285,13 +285,13 @@ export default function CVPage() {
                     Partner with businesses and founders to architect, build, and deploy custom full-stack web platforms from initial concept to production.
                   </li>
                   <li>
-                    Engineer backend APIs with Node.js, Express, Next.js Route Handlers, PostgreSQL, and MongoDB to power complex CRUD and operational workflows.
+                    Engineer backend APIs with Node.js, NestJS, Express, Next.js Route Handlers, PostgreSQL, MySQL, and MongoDB to power complex CRUD and financial/operational workflows.
                   </li>
                   <li>
                     Build secure multi-role admin dashboards, customer session management, and automated transactional email pipelines (Resend, Nodemailer).
                   </li>
                   <li>
-                    Develop responsive, accessible user interfaces in React, Next.js, TypeScript, and Tailwind CSS while managing cloud CI/CD deployments on Vercel and Render.
+                    Develop responsive, accessible user interfaces in React, Next.js, TypeScript, and Tailwind CSS while managing cloud CI/CD deployments on Vercel, Render, and Docker.
                   </li>
                 </ul>
               </div>
@@ -368,8 +368,70 @@ export default function CVPage() {
             </h2>
 
             <div className="space-y-9">
-              {/* Project A: Jay's Food Court */}
+              {/* Project 1: Silverhawk Digital Banking Platform */}
               <div>
+                <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 mb-1">
+                  <h3 className="text-base sm:text-lg font-bold text-[#090D16]">
+                    Silverhawk Digital Banking Platform — Institutional Retail &amp; Corporate Banking Core
+                  </h3>
+                  <a
+                    href="https://github.com/johnsonray1840-jpg/silverhawkbank"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-xs font-mono font-medium text-[#1D4ED8] hover:underline shrink-0"
+                  >
+                    <span>github.com/johnsonray1840-jpg/silverhawkbank</span>
+                    <ExternalLink className="w-3.5 h-3.5 print:hidden" />
+                  </a>
+                </div>
+
+                <p className="text-xs font-mono text-[#6B7280] mb-2.5">
+                  Stack: NestJS, TypeScript, Prisma ORM, MySQL 8, Socket.IO, Docker
+                </p>
+
+                <ul className="space-y-2 text-sm sm:text-[14.5px] text-[#374151] leading-[1.75] list-disc pl-5 marker:text-[#9CA3AF]">
+                  <li>
+                    Engineered an institutional-grade digital banking core across 35+ NestJS domain modules around an atomic double-entry general ledger (Decimal.js) and idempotent transaction interceptors for internal transfers, FX wires, loans, cards, escrow, and payroll.
+                  </li>
+                  <li>
+                    Enforced OWASP-aligned security headers, JWT + granular RBAC permission guards, real-time Socket.IO notifications, a Customer Banking Portal, and an Executive Admin &amp; Compliance Console.
+                  </li>
+                </ul>
+              </div>
+
+              {/* Project 2: AutoJobHunt AI */}
+              <div className="border-t border-[#F3F4F6] pt-8">
+                <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 mb-1">
+                  <h3 className="text-base sm:text-lg font-bold text-[#090D16]">
+                    AutoJobHunt AI — Autonomous AI Job Acquisition &amp; Operations Platform
+                  </h3>
+                  <a
+                    href="https://github.com/johnsonray1840-jpg/auto-jobhunt-bot"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-xs font-mono font-medium text-[#1D4ED8] hover:underline shrink-0"
+                  >
+                    <span>github.com/johnsonray1840-jpg/auto-jobhunt-bot</span>
+                    <ExternalLink className="w-3.5 h-3.5 print:hidden" />
+                  </a>
+                </div>
+
+                <p className="text-xs font-mono text-[#6B7280] mb-2.5">
+                  Stack: Next.js, TypeScript, Python, FastAPI, PostgreSQL, Redis, Celery, Docker, Gemini AI
+                </p>
+
+                <ul className="space-y-2 text-sm sm:text-[14.5px] text-[#374151] leading-[1.75] list-disc pl-5 marker:text-[#9CA3AF]">
+                  <li>
+                    Architected a multi-container recruitment platform combining Next.js, FastAPI, PostgreSQL, Redis, and Celery workers/scheduler for bounded async job discovery, URL verification, and SHA-256 cross-source deduplication.
+                  </li>
+                  <li>
+                    Implemented structured Gemini AI suitability scoring, automated PDF CV &amp; cover-letter generation, Fernet-encrypted Gmail OAuth reply classification, and Telegram operational alerts.
+                  </li>
+                </ul>
+              </div>
+
+              {/* Project 3: Jay's Food Court */}
+              <div className="border-t border-[#F3F4F6] pt-8">
                 <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 mb-1">
                   <h3 className="text-base sm:text-lg font-bold text-[#090D16]">
                     Jay&apos;s Food Court — Full-Stack Food Delivery &amp; Logistics Marketplace
@@ -399,7 +461,7 @@ export default function CVPage() {
                 </ul>
               </div>
 
-              {/* Project B: Global Citizen Immigration Platform */}
+              {/* Project 4: Global Citizen Immigration Platform */}
               <div className="border-t border-[#F3F4F6] pt-8">
                 <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 mb-1">
                   <h3 className="text-base sm:text-lg font-bold text-[#090D16]">
@@ -430,29 +492,7 @@ export default function CVPage() {
                 </ul>
               </div>
 
-              {/* Project C: Lone Star Autos */}
-              <div className="border-t border-[#F3F4F6] pt-8">
-                <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 mb-1">
-                  <h3 className="text-base sm:text-lg font-bold text-[#090D16]">
-                    Lone Star Autos — Full-Stack Automotive Dealership Platform
-                  </h3>
-                </div>
-
-                <p className="text-xs font-mono text-[#6B7280] mb-2.5">
-                  Stack: Node.js, Express.js, MongoDB, Socket.IO, Cloudinary, JWT
-                </p>
-
-                <ul className="space-y-2 text-sm sm:text-[14.5px] text-[#374151] leading-[1.75] list-disc pl-5 marker:text-[#9CA3AF]">
-                  <li>
-                    Built a dealership inventory and operations platform featuring RBAC admin dashboards, analytics, and automated Cloudinary media optimization.
-                  </li>
-                  <li>
-                    Integrated Socket.IO for real-time communication and live inventory state updates.
-                  </li>
-                </ul>
-              </div>
-
-              {/* Project D: ORC Investment Platform */}
+              {/* Project 5: ORC Investment Platform */}
               <div className="border-t border-[#F3F4F6] pt-8">
                 <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 mb-1">
                   <h3 className="text-base sm:text-lg font-bold text-[#090D16]">
