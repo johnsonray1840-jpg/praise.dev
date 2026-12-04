@@ -11,6 +11,16 @@ export const DEFAULT_PROJECTS = [
   },
   {
     _id: 'default-1',
+    title: 'AutoJobHunt AI — Autonomous Job Acquisition Platform',
+    description:
+      'Full-stack autonomous recruitment intelligence platform with multi-source async discovery, SHA-256 deduplication, Gemini AI suitability scoring, automated PDF CV & cover-letter tailoring, Fernet-encrypted Gmail OAuth reply tracking, and Telegram operational alerts.',
+    techStack: ['Next.js', 'TypeScript', 'Python', 'FastAPI', 'PostgreSQL', 'Redis', 'Celery', 'Docker', 'Gemini AI'],
+    liveUrl: 'https://github.com/johnsonray1840-jpg/auto-jobhunt-bot',
+    repoUrl: 'https://github.com/johnsonray1840-jpg/auto-jobhunt-bot',
+    deployedAt: '2026-09-12T12:00:00.000Z',
+  },
+  {
+    _id: 'default-2',
     title: "Jay's Food Court",
     description:
       '4-sided online food ordering and delivery marketplace featuring role-based dashboards for Customers, Kitchen Staff, Delivery Riders, and Super Admins, online payment checkout, and real-time order lifecycle tracking.',

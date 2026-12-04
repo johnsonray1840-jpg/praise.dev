@@ -252,6 +252,31 @@ export const RTX256_KNOWLEDGE_BASE = {
       verifiedAccomplishments:
         'Containerized full-stack core banking platform with double-entry accounting, idempotency protection, and RBAC.',
     },
+    {
+      id: 'autojobhunt-ai',
+      name: 'AutoJobHunt AI — Autonomous Job Acquisition Platform',
+      shortName: 'AutoJobHunt AI',
+      deployedDate: 'September 2026',
+      description:
+        'Full-stack autonomous recruitment intelligence platform with multi-source async discovery, SHA-256 deduplication, Gemini AI suitability scoring, automated PDF CV & cover-letter tailoring, Gmail OAuth reply tracking, and Telegram operational alerts.',
+      purpose:
+        'Automates end-to-end job discovery, verification, suitability scoring, and tailored application workflows across distributed containers.',
+      technologies: ['Next.js', 'TypeScript', 'Python', 'FastAPI', 'PostgreSQL', 'Redis', 'Celery', 'Docker', 'Gemini AI'],
+      features: [
+        'Bounded async multi-source job discovery & URL verification via Celery workers/scheduler',
+        'SHA-256 cross-source deduplication',
+        'Structured Gemini AI suitability scoring & automated PDF CV/cover-letter generation',
+        'Fernet-encrypted Gmail OAuth reply classification & Telegram operational alerts',
+      ],
+      architecture:
+        'Multi-container Next.js + Python FastAPI architecture backed by PostgreSQL, Redis, and Celery workers/beat scheduler.',
+      challengesSolved:
+        'Coordinating bounded async scraping, deduplication, encrypted OAuth token storage, and structured AI evaluation reliably across containerized services.',
+      liveUrl: 'https://github.com/johnsonray1840-jpg/auto-jobhunt-bot',
+      repoUrl: 'https://github.com/johnsonray1840-jpg/auto-jobhunt-bot',
+      verifiedAccomplishments:
+        'End-to-end containerized AI recruitment automation platform combining FastAPI, Celery, Redis, PostgreSQL, and Next.js.',
+    },
   ] as ProjectRecord[],
 
   // ============================================================================
@@ -658,6 +683,13 @@ Praise engineered dedicated **User and Admin CRUD dashboards**, an automated **c
 It combines vehicle inventory management, JWT-protected RBAC admin dashboards, and dealership analytics with **Socket.IO** for real-time inventory updates and **Cloudinary** pipelines for automated multi-image optimization.`;
   }
 
+  if (lower.includes('autojobhunt') || lower.includes('jobhunt') || lower.includes('celery') || lower.includes('fastapi') || lower.includes('recruitment')) {
+    const p = kb.projects[5];
+    return `**${p.name}** (${p.repoUrl}) is built with **${p.technologies.join(', ')}**.
+
+${p.purpose} It combines **Next.js, Python FastAPI, PostgreSQL, Redis, and Celery workers/scheduler** for bounded async job discovery, URL verification, SHA-256 deduplication, **Gemini AI** suitability scoring, automated PDF CV & cover-letter tailoring, Fernet-encrypted **Gmail OAuth** reply classification, and **Telegram** operational alerts.`;
+  }
+
   if (lower.includes('silverhawk') || lower.includes('banking') || lower.includes('bank') || lower.includes('ledger') || lower.includes('nestjs')) {
     const p = kb.projects[4];
     return `**${p.name}** (${p.repoUrl}) is built with **${p.technologies.join(', ')}**.
@@ -884,13 +916,14 @@ You can also check his GitHub (https://github.com/johnsonray1840-jpg) or ask me 
 
   // 10. Category C — All Projects Overview
   if (lower.includes('project') || lower.includes('built') || lower.includes('portfolio') || lower.includes('systems') || lower.includes('work')) {
-    return `Here are five key production systems Praise has architected:
+    return `Here are six key production systems Praise has architected:
 
 1. **Silverhawk Digital Banking Platform** (https://github.com/johnsonray1840-jpg/silverhawkbank) — Retail & corporate digital banking core with an atomic double-entry general ledger, idempotent transactions, and RBAC (*NestJS, TypeScript, Prisma, MySQL 8, Socket.IO, Docker*).
-2. **Jay's Food Court** (https://jays-food-court.vercel.app) — 4-sided food delivery & logistics marketplace with Customer, Kitchen, Rider, and Super Admin dashboards (*Next.js, TypeScript, Supabase, PostgreSQL*).
-3. **Global Citizen Immigration Platform** (https://global-immigration-platform.vercel.app/) — Immigration, travel eligibility checker, crypto deposit wallet & 3D WebGL AI guidance platform (*Next.js, TypeScript, Three.js*).
-4. **Lone Star Autos** — Full-stack automotive dealership platform with RBAC admin analytics, Cloudinary media optimization, and live Socket.IO inventory updates (*Node.js, Express, MongoDB, Socket.IO*).
-5. **ORC Investment Platform** — Timed investment programme & admin CRUD system with automated serverless cron ROI tracking (*Node.js, Neon PostgreSQL, Vercel Cron, Resend*).
+2. **AutoJobHunt AI** (https://github.com/johnsonray1840-jpg/auto-jobhunt-bot) — Autonomous recruitment intelligence platform with async multi-source discovery, SHA-256 deduplication, Gemini AI suitability scoring, CV tailoring, Gmail OAuth reply tracking, and Telegram alerts (*Next.js, FastAPI, Python, PostgreSQL, Redis, Celery, Docker*).
+3. **Jay's Food Court** (https://jays-food-court.vercel.app) — 4-sided food delivery & logistics marketplace with Customer, Kitchen, Rider, and Super Admin dashboards (*Next.js, TypeScript, Supabase, PostgreSQL*).
+4. **Global Citizen Immigration Platform** (https://global-immigration-platform.vercel.app/) — Immigration, travel eligibility checker, crypto deposit wallet & 3D WebGL AI guidance platform (*Next.js, TypeScript, Three.js*).
+5. **Lone Star Autos** — Full-stack automotive dealership platform with RBAC admin analytics, Cloudinary media optimization, and live Socket.IO inventory updates (*Node.js, Express, MongoDB, Socket.IO*).
+6. **ORC Investment Platform** — Timed investment programme & admin CRUD system with automated serverless cron ROI tracking (*Node.js, Neon PostgreSQL, Vercel Cron, Resend*).
 
 Which one would you like to explore in detail?`;
   }
